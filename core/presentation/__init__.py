@@ -1,0 +1,1 @@
+"""Shared Discord presentation system: formatting helpers, themed embeds, and stateful UI views."""

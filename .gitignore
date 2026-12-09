@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# SQLite WAL database & snapshots
+data/
+backups/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

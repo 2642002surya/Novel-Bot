@@ -1,0 +1,1 @@
+"""Typed runtime settings and structured logging configuration for Celestial Archive Pro."""
